@@ -1,0 +1,10 @@
+{
+	"name": "LS_adlscaresyncneel",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://adlscaresyncneel.dfs.core.windows.net/"
+		}
+	}
+}
