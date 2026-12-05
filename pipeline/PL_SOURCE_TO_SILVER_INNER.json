@@ -200,7 +200,7 @@
 				}
 			},
 			{
-				"name": "Insert In Progress status",
+				"name": "Update Success status",
 				"type": "Script",
 				"dependsOn": [
 					{
