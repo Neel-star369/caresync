@@ -187,11 +187,11 @@
 							"type": "Expression"
 						},
 						"load_type": {
-							"value": "@activity('Read table details').output.load_type",
+							"value": "@activity('Read table details').output.firstRow.load_type",
 							"type": "Expression"
 						},
 						"merge_keys": {
-							"value": "@coalesce(activity('Read table details').output.merge_keys,'')",
+							"value": "@coalesce(activity('Read table details').output.firstRow.merge_keys,'')",
 							"type": "Expression"
 						}
 					}
@@ -308,7 +308,7 @@
 							"typeProperties": {
 								"variableName": "watermark_value",
 								"value": {
-									"value": "@activity('Read table details').output.firstRow.watermark_value",
+									"value": "@activity('Read watermark Value').output.firstRow.watermark_value",
 									"type": "Expression"
 								}
 							}
@@ -330,7 +330,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"expression": {
-						"value": "@not(equals(activity('Read table details').output.load_type, 'FULL' ))",
+						"value": "@not(equals(activity('Read table details').output.firstRow.load_type,'FULL'))",
 						"type": "Expression"
 					},
 					"ifTrueActivities": [
